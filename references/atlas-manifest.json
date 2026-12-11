@@ -1,0 +1,68 @@
+{
+  "figures": [
+    {
+      "id": "01-onerec-think",
+      "image": "figures/01-onerec-think.png",
+      "sha256": "3c95c552df2e983782caa8a50a9361dc2628c06fbbec9a1a7ca52309989b2f98",
+      "width_px": 2350,
+      "height_px": 1545,
+      "source_pdf_sha256": "8fbd181d6084d247637aa2d626b52fecb079fb794308ac37f6a67b6202aa6540"
+    },
+    {
+      "id": "02-recgpt-foundation",
+      "image": "figures/02-recgpt-foundation.png",
+      "sha256": "04d53241d6a751ee7cd39baab41ae2f92c5cc2815dbd68c8c191ff43715ed58c",
+      "width_px": 2030,
+      "height_px": 600,
+      "source_pdf_sha256": "15e6a29cf9406ed7ae699f599543b642747830b8754577391888b48a880d03a9"
+    },
+    {
+      "id": "03-eager-llm",
+      "image": "figures/03-eager-llm.png",
+      "sha256": "47d31529b9d18887e324878d63046ef3079895d38974b2209c495d8077377496",
+      "width_px": 2525,
+      "height_px": 1760,
+      "source_pdf_sha256": "691ec47cb914997481468bbc193f4dd3cd7024bd02138ceea6177e7e0dbf92d2"
+    },
+    {
+      "id": "04-onerec-v2",
+      "image": "figures/04-onerec-v2.png",
+      "sha256": "7281fbf18b681b4c07948694133003685bfda4c7e2bd54d3ffbd2ab2b8bbf965",
+      "width_px": 2335,
+      "height_px": 1635,
+      "source_pdf_sha256": "9fc64e3575e07520e0f63770b7862b3c6f497e67790ef3fb3583797d96265730"
+    },
+    {
+      "id": "05-recgpt-system",
+      "image": "figures/05-recgpt-system.png",
+      "sha256": "671a2575985cb2375ae19ba63a67941e384d72de8a0b2c9ae5929b76a3618895",
+      "width_px": 2375,
+      "height_px": 1620,
+      "source_pdf_sha256": "107432324dcfef1b699371b9a34f9327a6b4aa47cbbc86d868f11fd57c346428"
+    },
+    {
+      "id": "06-flower",
+      "image": "figures/06-flower.png",
+      "sha256": "b57534a66cf4ff82f6a676922bbb2c138827717951a0fd0eb80bd1037b4ac664",
+      "width_px": 2525,
+      "height_px": 610,
+      "source_pdf_sha256": "1072680037872a1e24246fd5e199941ea824d036eb8743e01af8e17b916267f2"
+    },
+    {
+      "id": "07-dimerec",
+      "image": "figures/07-dimerec.png",
+      "sha256": "dcb6e930a1202b1d898c747741869247bbddaa32d563e85d1847a95160788b71",
+      "width_px": 2175,
+      "height_px": 795,
+      "source_pdf_sha256": "d630add9c761aa9e2f3f9bc3a92026a6a7d3f212777fc9dc4bfe63cf7fc62f5e"
+    },
+    {
+      "id": "08-ialp",
+      "image": "figures/08-ialp.png",
+      "sha256": "a935b7bfcce1eac20aaa9ae79198c70a61e1b7b791a7be9ef8d716cddd14ae45",
+      "width_px": 2525,
+      "height_px": 1065,
+      "source_pdf_sha256": "5ead712195777d2c7a6bf659ca5ffd03131dfcd5a4444fbf870523c63590fe1f"
+    }
+  ]
+}

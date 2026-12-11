@@ -1,0 +1,4 @@
+# Python 3.9+; only needed to rebuild/validate the bundled reference library.
+Pillow>=10.1,<12
+pypdfium2>=4.30,<6
+PyYAML>=6,<7

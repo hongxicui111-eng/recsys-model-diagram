@@ -1,0 +1,4 @@
+interface:
+  display_name: "推荐领域的模型画图skills"
+  short_description: "按任务选择多样构图，绘制生成式推荐、LLM 与强化学习的可编辑方法图"
+  default_prompt: "请使用 $recsys-model-diagram，根据我的论文和代码选择合适构图，绘制推荐系统方法图，交付可编辑源文件、SVG/PDF 和 PNG。"
